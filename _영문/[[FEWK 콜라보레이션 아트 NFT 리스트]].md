@@ -2,11 +2,11 @@
 
 ## 정의
 
-(Phase 후속 보강 — __wiki onepage 시드)
+FEWK 콜라보레이션 아트 NFT 리스트 * 작품명 : [달작가 글뚜레 Moonwriter x FEWK; 0078] 디스인티저그레이트 DISINTiGeRATE {{:wiki:nftcoll:fewkcoll_118.jpeg|}}
 
 ## 분류
 
-- (Phase 후반에 일괄 분류)
+- **분류 (CSV 기준)**: 기타 (자동 미분류·검수 대기)
 
 ## 동의어·단축어·유사어
 
@@ -29,15 +29,13 @@ Wondering about life and searching for ways to comfort the world. Moonwriter is 
 
 ## 변천사
 
-- (Phase 후속 정리)
+- (변천 정보 없음 — 단일 표기)
 
 ## 관련 키워드
 
 - [[FEWK 콜라보레이션 아트 NFT 리스트]]
 
 ## 비고·미해결
-
-- __wiki onepage 시드. 본문이 충분히 채워져 있으나 정의 추출 필요.
 
 ---
 
