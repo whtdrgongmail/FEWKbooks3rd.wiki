@@ -1,5 +1,16 @@
 # FEWK-AD 시대
 
+> ⚡ **요약**
+> 
+> <<FEWK-AD 시대>> FEWK-AD는 <사건 : 검은 수평선> 이전에 일어났던 사건으로 FEWK-AD는 FEWK-DZ와 FEWK-Core의 프리퀄 세계입니다.
+> AD의 의미는 기원후 (Anno Domini), 서기를 의미합니다.
+>
+> 🔖 **분류**: 사건
+> 🔗 **관련**: [[역사와 사건]] · [[<사건_검은 수평선>]] · [[FEWK-DZ]] · [[FEWK-Core]]
+
+---
+
+
 ## 정의
 
 <<FEWK-AD 시대>> FEWK-AD는 <사건 : 검은 수평선> 이전에 일어났던 사건으로 FEWK-AD는 FEWK-DZ와 FEWK-Core의 프리퀄 세계입니다. AD의 의미는 기원후 (Anno Domini), 서기를 의미합니다.

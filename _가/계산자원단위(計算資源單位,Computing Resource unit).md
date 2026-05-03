@@ -1,5 +1,15 @@
 # 계산자원단위(計算資源單位,Computing Resource unit)
 
+> ⚡ **요약**
+> 
+> 계산자원단위(計算資源單位,Computing Resource unit)
+>
+> 🔖 **분류**: 기술
+> 🔗 **관련**: [[문명과 기술]] · [[계산자원]] · [[A4 인텔리전스]] · [[바이트]]
+
+---
+
+
 ## 정의
 
 계산자원단위(計算資源單位,Computing Resource unit)

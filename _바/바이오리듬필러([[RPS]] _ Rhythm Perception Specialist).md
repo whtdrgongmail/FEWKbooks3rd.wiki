@@ -1,5 +1,15 @@
 # 바이오리듬필러([[RPS]] _ Rhythm Perception Specialist)
 
+> ⚡ **요약**
+> 
+> 바이오리듬필러(RPS : Rhythm Perception Specialist)
+>
+> 🔖 **분류**: 인물
+> 🔗 **관련**: [[RPS]] · [[신기]] · [[직업]] · [[대사국]]
+
+---
+
+
 ## 정의
 
 바이오리듬필러(RPS : Rhythm Perception Specialist)

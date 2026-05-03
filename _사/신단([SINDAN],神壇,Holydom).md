@@ -1,5 +1,15 @@
 # 신단([SINDAN],神壇,Holydom)
 
+> ⚡ **요약**
+> 
+> 신단([SINDAN],神壇,Holydom) *대표NFT: nft FEWK0067 * 목차: 신기
+>
+> 🔖 **분류**: 존재
+> 🔗 **관련**: [[nft FEWK0067]] · [[신기]] · [[존재]] · [[신사]]
+
+---
+
+
 ## 정의
 
 신단([SINDAN],神壇,Holydom) *대표NFT: nft FEWK0067 * 목차: 신기

@@ -1,5 +1,15 @@
 # 문명과 기술(Civilization & Technology)
 
+> ⚡ **요약**
+> 
+> 문명과 기술(Civilization & Technology)
+>
+> 🔖 **분류**: 용어
+> 🔗 **관련**: [[인터렉션]] · [[FEWK]] · [[<사건_검은 수평선>]] · [[메카트로닉스]]
+
+---
+
+
 ## 정의
 
 문명과 기술(Civilization & Technology)

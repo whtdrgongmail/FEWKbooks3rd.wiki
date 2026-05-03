@@ -1,5 +1,15 @@
 # [[FEWK 콜라보레이션 아트 NFT 리스트]]
 
+> ⚡ **요약**
+> 
+> FEWK 콜라보레이션 아트 NFT 리스트 * 작품명 : [달작가 글뚜레 Moonwriter x FEWK; 0078] 디스인티저그레이트 DISINTiGeRATE {{:wiki:nftcoll:fewkcoll_118.jpeg|}}
+>
+> 🔖 **분류**: 기타 (자동 미분류·검수 대기)
+> 🔗 **관련**: [[FEWK 콜라보레이션 아트 NFT 리스트]]
+
+---
+
+
 ## 정의
 
 FEWK 콜라보레이션 아트 NFT 리스트 * 작품명 : [달작가 글뚜레 Moonwriter x FEWK; 0078] 디스인티저그레이트 DISINTiGeRATE {{:wiki:nftcoll:fewkcoll_118.jpeg|}}

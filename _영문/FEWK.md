@@ -1,5 +1,16 @@
 # FEWK
 
+> ⚡ **요약**
+> 
+> 콘텐츠 저작권: 김동은 Kim Dongeun (활동명 하얀용 / WhtDrgon) 개인.
+> 상표권: MEJE Works Corp.
+>
+> 🔖 **분류**: 장소
+> 🔗 **관련**: [[화폐와 자산]]
+
+---
+
+
 ## 정의
 
 콘텐츠 저작권: 김동은 Kim Dongeun (활동명 하얀용 / WhtDrgon) 개인. 상표권: MEJE Works Corp.
